@@ -146,18 +146,22 @@ Mi proyecto de inteligencia artificial. Los detalles, pronto.<br>
 <table>
 <tr>
 <td align="center" width="25%">
+<a href="https://commons.wikimedia.org/wiki/File:Nietzsche1882.jpg"><img src="assets/nietzsche.jpg" width="110" alt="Retrato de Nietzsche"/></a><br>
 <b>Nietzsche</b><br>
 <sub>Crear tus propios valores y superarte cada día.</sub>
 </td>
 <td align="center" width="25%">
+<a href="https://commons.wikimedia.org/wiki/File:Albert_Camus,_gagnant_de_prix_Nobel,_portrait_en_buste,_pos%C3%A9_au_bureau,_faisant_face_%C3%A0_gauche,_cigarette_de_tabagisme.jpg"><img src="assets/camus.jpg" width="110" alt="Retrato de Camus"/></a><br>
 <b>Camus</b><br>
 <sub>Frente al absurdo, rebelarse y seguir empujando la roca.</sub>
 </td>
 <td align="center" width="25%">
+<a href="https://commons.wikimedia.org/wiki/File:Jean-Paul_Sartre_1965_(JOKAHBL3E_F08-3)_(cropped).tif"><img src="assets/sartre.jpg" width="110" alt="Retrato de Sartre"/></a><br>
 <b>Sartre</b><br>
 <sub>Somos lo que hacemos con nuestra libertad.</sub>
 </td>
 <td align="center" width="25%">
+<a href="https://commons.wikimedia.org/wiki/File:Arthur_Schopenhauer,_from_The_Story_of_Philosophy.jpg"><img src="assets/schopenhauer.jpg" width="110" alt="Retrato de Schopenhauer"/></a><br>
 <b>Schopenhauer</b><br>
 <sub>Entender la voluntad que mueve al mundo.</sub>
 </td>
@@ -165,6 +169,8 @@ Mi proyecto de inteligencia artificial. Los detalles, pronto.<br>
 </table>
 
 <sub>Absurdismo · nihilismo activo · existencialismo — buscando siempre el orden lógico dentro del caos técnico.</sub>
+
+<sub>Fotos: Wikimedia Commons, recortadas. Sartre: archivo JOKA, <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>.</sub>
 
 </div>
 
@@ -177,19 +183,19 @@ Mi proyecto de inteligencia artificial. Los detalles, pronto.<br>
 <table>
 <tr>
 <td align="center" width="25%">
-<img src="assets/dota2.gif" width="170" height="110" alt="Dota 2"/><br>
+<a href="https://www.dota2.com/hero/pangolier"><img src="assets/dota2.gif" height="96" alt="Pangolier, Dota 2"/></a><br>
 <b>Dota 2</b>
 </td>
 <td align="center" width="25%">
-<img src="assets/tekken7.gif" width="170" height="110" alt="Tekken 7"/><br>
+<a href="https://giphy.com/gifs/UtXVtTcDxAb1S57Xl3"><img src="assets/tekken7.gif" height="96" alt="Lei Wulong, Tekken 7"/></a><br>
 <b>Tekken 7</b>
 </td>
 <td align="center" width="25%">
-<img src="assets/genshin.gif" width="170" height="110" alt="Genshin Impact"/><br>
+<a href="https://giphy.com/gifs/jMCslK7FTOn705tbm7"><img src="assets/genshin.gif" height="96" alt="Kinich, Genshin Impact"/></a><br>
 <b>Genshin Impact</b>
 </td>
 <td align="center" width="25%">
-<img src="assets/mlbb.gif" width="170" height="110" alt="Mobile Legends"/><br>
+<a href="https://tenor.com/view/gusion-gusion-k-gusion-kof-mobile-legends-gusion-mobile-legends-kof-gif-186337549343842492"><img src="assets/mlbb.gif" height="96" alt="Gusion, Mobile Legends"/></a><br>
 <b>Mobile Legends</b>
 </td>
 </tr>
