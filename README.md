@@ -127,7 +127,7 @@ Mi proyecto de inteligencia artificial. Los detalles, pronto.<br>
 <img src="https://streak-stats.demolab.com/?user=Roberto-Araujo-98&hide_border=true&background=0d1117&ring=00d2ff&fire=00FF99&currStreakLabel=00d2ff&sideLabels=00d2ff&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=1f2933" height="165" alt="racha" />
 <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=Roberto-Araujo-98&layout=compact&hide_border=true&bg_color=0d1117&title_color=00d2ff&text_color=ffffff&langs_count=6" height="165" alt="lenguajes" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Roberto-Araujo-98&bg_color=0d1117&color=ffffff&line=00d2ff&point=00FF99&area=true&area_color=00d2ff&hide_border=true&custom_title=Contribuciones%20%C2%B7%20Contributions%20%C2%B7%20%D0%92%D0%BA%D0%BB%D0%B0%D0%B4" width="100%" alt="gráfico de actividad" />
+<img src="https://raw.githubusercontent.com/Roberto-Araujo-98/Roberto-Araujo-98/output/activity.svg" width="100%" alt="gráfico de actividad" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Roberto-Araujo-98/Roberto-Araujo-98/output/snake-dark.svg">
